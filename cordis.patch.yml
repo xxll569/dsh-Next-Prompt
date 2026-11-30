@@ -1,0 +1,3 @@
+- insert:
+    - id: dsh-plugin-next-prompt
+      name: 'dsh-plugin-next-prompt'

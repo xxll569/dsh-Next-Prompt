@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-Next-Prompt",
+    "description": "Context-aware ghost-text input prediction for DeepSeek Harness. Predicts your next message from the assistant's last answer using the active default LLM and displays it as grey ghost text inside the composer — press Tab or click the Tab key cap to accept. While typing, it matches pre-generated replies immediately and, after a ~450 ms pause, asks the model for an inline continuation. Makes lightweight model requests (consuming a small number of tokens) and falls back to built-in phrases if a request fails. Stays hidden while a turn is running, for multi-line drafts, for / commands, or when @ reference chips are present. Turning the plugin off stops both hints and extra model requests."
+  }
+}

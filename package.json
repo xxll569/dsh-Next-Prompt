@@ -1,0 +1,56 @@
+{
+  "name": "dsh-plugin-next-prompt",
+  "version": "1.0.0",
+  "description": "Context-aware ghost-text input prediction for DeepSeek Harness — predicts your next prompt from the assistant's reply, press Tab to accept.",
+  "license": "Apache-2.0",
+  "author": "leizo",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "autocomplete",
+    "ghost-text",
+    "input-prediction",
+    "next-prompt"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/xxll569/dsh-Next-Prompt.git"
+  },
+  "homepage": "https://github.com/xxll569/dsh-Next-Prompt#readme",
+  "bugs": {
+    "url": "https://github.com/xxll569/dsh-Next-Prompt/issues"
+  },
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}
